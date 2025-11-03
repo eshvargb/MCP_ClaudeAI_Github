@@ -6,30 +6,30 @@
 
 ## 🎯 **Overview**
 
-Enterprise-grade **Model Context Protocol (MCP) server** for GitHub integration with advanced analytics, AI-powered insights, and intelligent caching. Built for technical interviews and production environments.
+Comprehensive **Model Context Protocol (MCP) server** for GitHub integration with 15+ powerful tools for repository management, analytics, and insights. Transform your GitHub workflow with advanced search, AI-powered analysis, and organization intelligence.
 
-**Key Features:**
-- 🧠 AI-powered repository analytics with health scoring
-- ⚡ Smart caching (5x faster, 90% fewer API calls)
-- 🔍 Advanced search and discovery tools
-- 🏢 Organization intelligence and insights
-- 📊 Real-time performance monitoring
+**Key Capabilities:**
+- 🛠️ Complete repository lifecycle management (create, analyze, manage, delete)
+- 🧠 AI-powered repository health scoring and insights
+- 🔍 Advanced search with filters, trending analysis, and discovery tools
+- 🏢 Organization-wide analytics and technology stack insights
+- � User profiles, contributor analysis, and team collaboration metrics
 
-## 🛠️ **Core Features**
+## 🛠️ **GitHub Tools Overview**
 
-| Category | Tools | Key Capabilities |
-|----------|-------|------------------|
-| **Repository Management** | 5 tools | Creation, listing, analysis, deletion, user profiles |
-| **Analytics & Intelligence** | 3 tools | Health scoring, AI insights, issue/PR analysis |
-| **Search & Discovery** | 2 tools | Advanced search, trending repositories |
-| **Organization Intelligence** | 1 tool | Portfolio analytics, technology stack analysis |
-| **System Management** | 3 tools | Cache statistics, rate limiting, performance monitoring |
+| Category | Tools | GitHub Capabilities |
+|----------|-------|---------------------|
+| **Repository Management** | 5 tools | Create repos with templates, list & filter repositories, get detailed repo info, safe deletion, user profiles |
+| **Analytics & Intelligence** | 3 tools | Repository health scoring, contributor analytics, issue/PR pattern analysis, development insights |
+| **Search & Discovery** | 2 tools | Multi-filter repository search, trending repository detection, technology discovery |
+| **Organization Intelligence** | 1 tool | Organization portfolio analysis, technology stack insights, team collaboration metrics |
+| **System Management** | 3 tools | Performance monitoring, API usage tracking, system health checks |
 
-**Performance Metrics:**
-- ⚡ 5x faster response times with smart caching
-- 📉 90% reduction in GitHub API calls
-- 🎯 99.9% uptime with error handling and retries
-- 📊 Real-time monitoring and health checks
+**What You Can Do:**
+- 🏗️ **Repository Operations**: Create, configure, analyze, and manage GitHub repositories
+- 📊 **Deep Analytics**: Get health scores, contributor patterns, and development insights  
+- � **Smart Discovery**: Find repositories by language, activity, stars, and custom filters
+- 🏢 **Organization Insights**: Analyze entire organization portfolios and technology stacks
 
 ## 🚀 **Quick Setup**
 
@@ -73,65 +73,99 @@ Add to `~/.config/claude-desktop/claude_desktop_config.json`:
 
 **Restart Claude Desktop** to activate the MCP server.
 
-## � **Usage Examples**
+## 💡 **GitHub Tool Examples**
 
-### Basic Operations
+### Repository Management
 ```
-Get repository analytics for "microsoft/vscode" with health scoring and insights
-```
-```
-Search for trending Python repositories with more than 1000 stars
+Create a new repository "my-project" with Python template and MIT license
 ```
 ```
-Get organization insights for "google" including portfolio analytics
-```
-
-### Advanced Analytics
-```
-Analyze issue resolution patterns for "kubernetes/kubernetes"
+List all my repositories sorted by last activity with health indicators
 ```
 ```
-Show cache performance metrics and API usage statistics
+Get detailed analytics for "facebook/react" including contributor diversity and code metrics
 ```
 
-## 🎯 **Why This Project?**
+### Advanced Search & Discovery
+```
+Search for trending machine learning repositories created in 2024 with 1000+ stars
+```
+```
+Find Go microservice repositories with active development and good documentation
+```
+```
+Get trending repositories in artificial intelligence with growth metrics
+```
 
-**Perfect for Technical Interviews:**
-- **Advanced Python**: Async/await, caching, error handling, type safety
-- **System Design**: Performance optimization, scalability patterns  
-- **AI Integration**: Health scoring, pattern recognition, insights
-- **Enterprise Patterns**: Monitoring, testing, documentation
+### Organization Intelligence  
+```
+Analyze organization "microsoft" technology stack and portfolio health
+```
+```
+Get insights on team collaboration patterns for "kubernetes/kubernetes"
+```
 
-**Technical Highlights:**
-- 🚀 5x faster responses with intelligent caching
-- 📉 90% reduction in API calls through optimization
-- 🧠 AI-powered repository health scoring (A+ to F grades)
-- 🔧 Production-ready with comprehensive error handling
+### Analytics & Insights
+```
+Analyze issue resolution patterns and PR workflow efficiency for any repository
+```
+```
+Get AI-powered repository health scoring with actionable recommendations
+```
 
-## 📚 **Available Tools** (15 Total)
+## 🎯 **Why This GitHub MCP Server?**
 
-**Repository Management** (5 tools):  
-`create_github_repository`, `list_github_repositories`, `get_github_repository`, `delete_github_repository`, `get_github_user_info`
+**Comprehensive GitHub Integration:**
+- **Complete Workflow**: From repository creation to advanced analytics and insights
+- **AI-Powered Analysis**: Intelligent health scoring, pattern recognition, and recommendations
+- **Organization Scale**: Handle individual repos to entire organization portfolios
+- **Developer Focused**: Built by developers, for developers, with real-world use cases
 
-**Analytics & Intelligence** (3 tools):  
-`get_repository_analytics`, `get_repository_insights`, `analyze_repository_issues`
+**Key GitHub Features:**
+- 🏗️ **Repository Lifecycle**: Create, configure, analyze, manage, and delete repositories
+- 📊 **Advanced Analytics**: Health scoring (A+ to F), contributor analysis, development patterns
+- � **Smart Discovery**: Multi-dimensional search with language, activity, and quality filters
+- 🏢 **Organization Intelligence**: Portfolio analytics, technology stack insights, team metrics
 
-**Search & Discovery** (2 tools):  
-`search_repositories_advanced`, `get_trending_repositories`
+## 📚 **Complete GitHub Toolset** (15 Tools)
 
-**Organization Intelligence** (1 tool):  
-`get_organization_insights`
+### 🏗️ **Repository Management** (5 tools)
+- **`create_github_repository`** - Create repositories with templates, licenses, and configurations
+- **`list_github_repositories`** - List and filter repositories with sorting and metadata
+- **`get_github_repository`** - Get detailed repository information and statistics
+- **`delete_github_repository`** - Safely delete repositories with confirmation
+- **`get_github_user_info`** - Get user profiles, activity, and contribution metrics
 
-**System Management** (3 tools):  
-`get_cache_statistics`, `clear_cache`, `get_rate_limit_status`
+### 🧠 **Analytics & Intelligence** (3 tools)  
+- **`get_repository_analytics`** - Comprehensive repo health scoring and contributor analysis
+- **`get_repository_insights`** - AI-powered insights and development pattern analysis
+- **`analyze_repository_issues`** - Issue/PR workflow analysis and resolution patterns
 
-## � **Security & Best Practices**
+### 🔍 **Search & Discovery** (2 tools)
+- **`search_repositories_advanced`** - Multi-filter search by language, stars, activity, dates
+- **`get_trending_repositories`** - Discover trending repositories with growth metrics
 
+### 🏢 **Organization Intelligence** (1 tool)
+- **`get_organization_insights`** - Organization portfolio analytics and technology stack insights
+
+### ⚙️ **System Management** (3 tools)
+- **`get_cache_statistics`** - Monitor system performance and usage patterns
+- **`clear_cache`** - Manage cached data and refresh information  
+- **`get_rate_limit_status`** - Track GitHub API usage and limits
+
+## 🔒 **GitHub Integration & Security**
+
+**GitHub API Integration:**
+- Full GitHub REST API v3 integration with comprehensive error handling
+- Support for personal access tokens with minimal required permissions
+- Automatic rate limit detection and management
+- Real-time API usage monitoring and optimization
+
+**Security Best Practices:**
 - Secure token storage in environment variables only
-- Minimal required GitHub permissions (`repo`, `user`)
-- HTTPS-only API communication with rate limiting
-- Comprehensive error handling and audit logging
-- No data persistence beyond cache TTL (1 hour default)
+- Minimal required GitHub permissions (`repo`, `user`, optional `read:org`)
+- HTTPS-only API communication with request validation
+- No sensitive data logging or persistent storage
 
 ## 📚 **Documentation & Testing**
 
